@@ -2,6 +2,8 @@
 
 small shitty fluxer client for emacs 29+
 
+![fluxer.el screenshot](screenshot.png)
+
 channel picker needs treemacs so if you don't have it you are out luck im afraid, websockets is also needed for obvious reasons
 
 
